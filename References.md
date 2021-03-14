@@ -13,7 +13,8 @@ There's a lot of detail but it's hard to find as it lacks an index.
 
 **Continuous Delivery**,
 _Reliable Software Releases through Build, Test, and Deployment Automation_
-Jez Humble, David Farley,
+Jez Humble and
+David Farley,
 Addison Wesley,
 ISBN [9780321601919](https://www.amazon.co.uk/Continuous-Delivery-Deployment-Automation-Addison-Wesley/dp/0321601912)
 
@@ -28,6 +29,20 @@ Manning,
 ISBN [9781617296277](https://www.manning.com/books/unit-testing).
 
 Comments:
+
+#### _Martin, Martin 2009_
+
+**Agile Principles, Patterns, and Pratices in C#**
+Rober C. Martin and
+Micah Martin,
+Prentice Hall,
+ISBN [9780131857254](https://www.pearson.com/us/higher-education/program/Martin-Agile-Principles-Patterns-and-Practices-in-C/PGM167823.html)
+
+Comments: Contains:
+
+* Manifesto for Agile Software Development
+* Pratices of Extreme Programming
+* The Principles of Object Oriented Design
 
 ##### _Newman 2015_
 
