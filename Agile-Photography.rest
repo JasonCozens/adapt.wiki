@@ -28,7 +28,9 @@ In the context of software devlopment the production line is in essence the comp
 
 According to Boyd (Add ref.), decision-making occurs in a recurring cycle of observe–orient–decide–act. An entity (whether an individual or an organization) that can process this cycle quickly, observing and reacting to unfolding events more rapidly than an opponent, can thereby "get inside" the opponent's decision cycle and gain the advantage.
 
-In terms of the Design and Deliver table from Accelerate (Add ref.), OOD is  the left column, whilst A is the right column.
+In terms of the Design and Deliver table from Accelerate
+(`Forsgren, Humble, Kim 2018 <https://github.com/JasonCozens/adapt/wiki/References#forsgren-humble-kim-2018>`_),
+OOD is  the left column, whilst A is the right column.
 
 .. list-table:: Design vs. Delivery
    :widths: 1 1
