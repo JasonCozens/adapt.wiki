@@ -1,0 +1,22 @@
+# A Short History of Photography
+
+* Holiday planning (sprint)
+* Photo Development - Continuous Delivery
+* Social media release
+
+.. list-table:: Design vs. Delivery
+   :widths: 1 1
+   :header-rows: 2
+
+   * - Product Design and Development
+     - Product Delivery
+   * -
+     - (Build, Testing, Deployment)
+   * - Create new products and services that solve customer problems using hypothesis-driven delivery, modern UX, design thinking
+     - Enable fast flow from development to production and reliable releases by standardising work, and reducing variablity and batch sizes. 
+   * - Feature design and implementation may require work that has never been performed before.
+     - Integration, test and deployment must be performed as quickly as possible.
+   * - Estimates are highly uncertain.
+     - Cycle times should be well-known and predicatble.
+   * - Outcomes are highly variable.
+     - Outcomes should have low variablilty.
