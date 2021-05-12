@@ -9,10 +9,21 @@ ISBN: [9781449337162](https://www.oreilly.com/library/view/async-in-c/9781449337
 Comments: A very short book (94 pages).
 There's a lot of detail but it's hard to find as it lacks an index.
 
+##### _Forsgren, Humble, Kim 2018_
+
+**Accelerate**,
+_Building and Scaling High Performing Technology Organizations_
+Nicole Forsgren,
+Jez Humble,
+Gene Kim,
+ISBN [9781942788331](https://itrevolution.com/book/accelerate/)
+
+Comments: Details of capabilities to drive improvement.
+
 ##### _Humble, Farley 2010_
 
 **Continuous Delivery**,
-_Reliable Software Releases through Build, Test, and Deployment Automation_
+_Reliable Software Releases through Build, Test, and Deployment Automation_,
 Jez Humble and
 David Farley,
 Addison Wesley,
