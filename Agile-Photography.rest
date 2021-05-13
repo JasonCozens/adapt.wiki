@@ -63,4 +63,4 @@ Notes
 * Optimize for delivery
 * A perfect product has no value until it is delivered
 * First to market often wins
-* Delivering behind he market reduces values
+* Delivering behind the market reduces values (e.g. Twitter)
