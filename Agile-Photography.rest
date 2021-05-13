@@ -55,3 +55,12 @@ OOD is  the left column, whilst A is the right column.
      - Cycle times should be well-known and predicatble.
    * - Outcomes are highly variable.
      - Outcomes should have low variablilty.
+
+Notes
+#####
+
+* Optimize for fast feedback.
+* Optimize for delivery
+* A perfect product has no value until it is delivered
+* First to market often wins
+* Delivering behind he market reduces values
