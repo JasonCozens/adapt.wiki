@@ -1,6 +1,11 @@
 A Short History of Photography
 ##############################
 
+As an example of fast feedback and an anology to agile vs continuous delivery use the example of the advances in photography.
+The "development" process in photography will be analogous to CD.
+Explain how the increased feedback speed of the development process means the quality of teenagers' photographs are now comparable to the professionals of the late 1800s.
+Also how the setting up of a photo shoot is expensive (agile) and often difficult to repeat.
+
 * Holiday planning (sprint)
 * Photo Development - Continuous Delivery
 * Social media release
@@ -11,6 +16,8 @@ Fast Feedback
 The OODA (Observe, Orient, Design, Act) Loop
 ********************************************
 
+See: `OODA Diagram <https://en.wikipedia.org/wiki/OODA_loop#/media/File:OODA.Boyd.svg>`_ (This image/link needs fixing).
+
 .. image:: https://en.wikipedia.org/wiki/OODA_loop#/media/File:OODA.Boyd.svg
   :width: 400
   :alt: Diagram of the OODA loop
@@ -18,13 +25,13 @@ The OODA (Observe, Orient, Design, Act) Loop
 
 A fundamental principle of agile is the frequent delivery of software
 (Deliver working software frequently, from a couple of weeks to a couple of months, with a preference for the shorter timescale).
-CD (Continuous Delivery) takes this further advocating that the lataest working version of a software system should be delivered several times a day.
+CD (Continuous Delivery) takes this further advocating that the latest working version of a software system should be delivered several times a day.
 Note that CD does not mean that the software is released at this frequency.
 There is a clear distinction between delivery, deployment and release.
 
-One of the flaws in agile is that a design process (software development) is treated like a production process. The principles of lean/lean (e.g. WIP, etc.) came from Toyota production lines where the products had already been designed and the production lines were in place. The practices of lean were aimed at optimising the production line.
+One of the flaws in agile is that a design process (software development) is treated like a production process. The principles of lean/lean (e.g. WIP, etc.) came from Toyota production lines where the products had already been designed and the production lines were in place. The practices of lean were aimed at optimizing the production line.
 
-In the context of software devlopment the production line is in essence the compiler. If we look at the OODA loop we the process of software devlopment comprises the Observe, Orient, Act steps. Observe is the analysis of what exists, orient is defining where we want to go and design is how are we going to get there. The Act part answers the question "does it work?". Any effort spent in the Act part adds no value to the product. The product has been designed before we go into the act. The cost of Acting should tend to zero. Value comes from OOD.
+In the context of software development the production line is in essence the compiler. If we look at the OODA loop we the process of software development comprises the Observe, Orient, Act steps. Observe is the analysis of what exists, orient is defining where we want to go and design is how are we going to get there. The Act part answers the question "does it work?". Any effort spent in the Act part adds no value to the product. The product has been designed before we go into the act. The cost of Acting should tend to zero. Value comes from OOD.
 
 According to Boyd (Add ref.), decision-making occurs in a recurring cycle of observe–orient–decide–act. An entity (whether an individual or an organization) that can process this cycle quickly, observing and reacting to unfolding events more rapidly than an opponent, can thereby "get inside" the opponent's decision cycle and gain the advantage.
 
