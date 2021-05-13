@@ -29,7 +29,7 @@ CD (Continuous Delivery) takes this further advocating that the latest working v
 Note that CD does not mean that the software is released at this frequency.
 There is a clear distinction between delivery, deployment and release.
 
-One of the flaws in agile is that a design process (software development) is treated like a production process. The principles of lean/lean (e.g. WIP, etc.) came from Toyota production lines where the products had already been designed and the production lines were in place. The practices of lean were aimed at optimizing the production line.
+One of the flaws in agile is that a design process (software development) is treated like a production process. The principles of agile/lean (e.g. WIP, etc.) came from Toyota production lines where the products had already been designed and the production lines were in place. The practices of lean were aimed at optimizing the production line.
 
 In the context of software development the production line is in essence the compiler. If we look at the OODA loop we the process of software development comprises the Observe, Orient, Act steps. Observe is the analysis of what exists, orient is defining where we want to go and design is how are we going to get there. The Act part answers the question "does it work?". Any effort spent in the Act part adds no value to the product. The product has been designed before we go into the act. The cost of Acting should tend to zero. Value comes from OOD.
 
