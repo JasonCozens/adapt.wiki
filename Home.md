@@ -9,3 +9,7 @@ The software industry has accepted the concept of a bug as a standard operating 
 # Different Types of Software and Relative Costs
 
 Many software systems contain faults
+
+# Local Net as an Example Application
+
+This site is aimed at using adaptation to build fast changing reliable computer systems. As an example system the decentralisation of internet management to local management will be developed.
