@@ -1,0 +1,8 @@
+ # Eight communication methods, including
+
+ * socket
+ * http (including httpclient and other url communication)
+ * https (encrypted http)
+ * gsm (sms sms, MMS)
+ * sip (telephone, voice transmission protocol, netmeeting also used it)
+ * nfc (the most common credit card consumption, it will be used in short-range communication. nfc is not Bluetooth and infrared, it is IF, it can help Bluetooth to connect, although the RFID-RF transmission range is small, but it is faster than Bluetooth and Rfid is good), Bluetooth and rfid (RF transmission).
