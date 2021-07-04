@@ -1,0 +1,1 @@
+One of the biggest problems with the internet today is security and establishing identity. Whilst the management of internet applications remains with large, centratlised profit based coompaines it is dificult to see how the situation will improve. The aim of local net is to put managemnt into the hands of local people so identity can be established through personal contact.
