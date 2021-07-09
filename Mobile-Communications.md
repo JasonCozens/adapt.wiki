@@ -14,3 +14,7 @@ https://developer.android.com/
 # Running a Web Server on an Android Device
 
 * [How to Turn an Android Device Into a Web Server](https://www.makeuseof.com/tag/turn-android-device-web-server/)
+
+## Network Idea 1
+
+[[https://github.com/JasonCozens/adapt/blob/main/images/NetworkIdea-001.png|alt=octocat]]
