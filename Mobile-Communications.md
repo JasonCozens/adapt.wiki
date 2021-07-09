@@ -10,3 +10,7 @@
 # Android Architecture
 
 https://developer.android.com/
+
+# Running a Web Server on an Android Device
+
+* [How to Turn an Android Device Into a Web Server](https://www.makeuseof.com/tag/turn-android-device-web-server/)
