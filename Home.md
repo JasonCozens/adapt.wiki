@@ -8,7 +8,7 @@ In fact Bob Martin's 11 principles ([Martin, Martin, 2009](https://github.com/Ja
 
 # Bugs are Faults
 
-The software industry has accepted the concept of a bug as a standard operating pratice.
+The software industry has accepted the concept of a bug as a standard operating practice. This allows companies to release products with faults. Is it possible to deliver software without faults. There are different types of faults one is where the code fails, one is where the code does not implement the requirements correctly, another is where the requirements are incorrect.
 
 # Different Types of Software and Relative Costs
 
