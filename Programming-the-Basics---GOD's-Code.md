@@ -1,4 +1,13 @@
 8/12/2001
+# Overview
+
+This paper summarizes my life's work so far. That's about 46 years plus or take a bit.
+
+It could have been written in less time had I had more cooperation.
+
+I am not annoyed with others closed mindedness just disappointed.
+
+## Gallery - Some Images from the Work
 
 ![](https://static.wikia.nocookie.net/greatc/images/3/3f/CR-FLAME.png/revision/latest/scale-to-width-down/117?cb=20120109130358)
 
@@ -6,7 +15,9 @@
 
 ![](https://static.wikia.nocookie.net/greatc/images/d/d3/PXIV.010.png/revision/latest/scale-to-width-down/1000?cb=20120217072026)
 
-Today's Running List
+## Today's Running List
+
+I've found the words of musicians often more useful than scientific papers and theories. Songs seem to ring true in a way labored mathematics does not.
 
 * Losing It, Rush
 * Kathy's Song, Simon and Garfunkel
