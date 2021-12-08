@@ -69,7 +69,7 @@ public class Conuter : ICounter
 
 ![Heartbeat](https://www.allaboutcircuits.com/uploads/articles/inverter-with-feedback.jpg)
 
-God realized he had broken the sacred Single Responsible Principle of the diehards who didn't understand the individual. So he tried to abo;ish the gun and let the heart break itself when it was ready or not and so you see that's why I miss my wife so much. I wasn't ready.
+God realized he had broken the sacred Single Responsible Principle of the diehards who didn't understand the individual. So he tried to abolish the gun and let the heart break itself when it was ready or not and so you see that's why I miss Julie so much. I wasn't ready.
 
 ## End of Life Counters
 
