@@ -51,7 +51,18 @@ The Gun was straight forward it was simply a small error during an agents manufa
 
 Relying on guns for end of life care meant agents with resources could live much longer that poor resources. There seemed to be an injustice whenever the agents are allowed to make the rules. Fair kills were introduced with plagues and famines,
 
+## Counting the Deaths
+
+God would want a way of tracking all the agents that got killed so no agent was around too long.
+If was agent was unaccounted for this could cause a devil of a problem.
+
+Building a counter at first appeared to be a straight forward problem.
+But then God thought what if one count was missed.
+He realized what he would need to build would be a switch that was reliable and he could guarantee its behavior along discontinuous paths. 
+
 ## Simple Interfaces
+
+Let's all work on this together, get your computers at the ready.
 
 If we are going to kill anything we need a way for the hunter to communicated with the hunted. At either end of this communication a cpm[ound interface is needed:
 
