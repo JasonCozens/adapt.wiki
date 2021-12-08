@@ -1,4 +1,10 @@
-8/12/2001
+8/12/2001 - 1st Draft
+
+_Metaphors and analogies need improving - what is an ergodic journey FFS?_
+_Order of service needs rearranging Counting Heartbeats should be last section_
+_Also show problems encountered when handling irrational counters_
+_Show that transcendental counters are more reliable but you have problems proving you've got one_
+
 # Overview
 
 This paper summarizes my life's work so far. That's about 46 years plus or take a bit.
