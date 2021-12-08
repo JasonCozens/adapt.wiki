@@ -64,11 +64,11 @@ He realized what he would need to build would be a switch that was reliable and 
 
 Let's all work on this together, get your computers at the ready.
 
-If we are going to kill anything we need a way for the hunter to communicated with the hunted. At either end of this communication a cpm[ound interface is needed:
+If we are going to kill anything we need a way for the hunter to communicated with the hunted. At either end of this communication a compound interface is needed:
 
 * Simple Interface
 * Data Contract
-* Nehaviour Contract
+* Behaviour Contract
  
 Components need to communicate. They communicate through interfaces explicit or implicit.
 
