@@ -1,9 +1,22 @@
-God wanted a way of killing sentient beings so he invented the gun. Making sure the kills were fair became very difficult as it relied on counting. God knew that counting was an unreliable process so he gave up counting sentients and just killing them in an ergodic journey around his Universe.
+8/12/2001
 
+God wanted a way of killing agents so he invented the gun. Making sure the kills were fair became very difficult as it relied on counting. God knew that counting was an unreliable process so he gave up counting agents and just killing them in an ergodic journey around his Universe. He soon tired of this and let the agents kill themselves. Any agent would die when its heart stopped.
+
+## Experiment V (IV without sound - thanks Kate)
+
+* The Gun
+* Fair Kills
+* Broken Hearts
 
 ## Simple Interfaces
+
+If we are going to kill anything we need a way for the hunter to communicated with the hunted. At either end of this communication a cpm[ound interface is needed:
+
+* Simple Interface
+* Data Contract
+* Nehaviour Contract
  
-Components need to communicate. They communicate through interface explicit or implicit.
+Components need to communicate. They communicate through interfaces explicit or implicit.
 
 ``` csharp
 public class Conuter : ICounter
