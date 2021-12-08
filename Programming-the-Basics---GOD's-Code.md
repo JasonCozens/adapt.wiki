@@ -31,6 +31,8 @@ I've found the words of musicians often more useful than scientific papers and t
 * At home he feels like a Tourist, Gang of 4
 * Language, Suzanne Vega
 
+## Introduction
+
 God wanted a way of killing agents so he invented the gun. Making sure the kills were fair became very difficult as it relied on counting. God knew that counting was an unreliable process so he gave up counting agents and just killing them in an ergodic journey around his Universe. He soon tired of this and let the agents kill themselves. Any agent would die when its heart stopped.
 
 ## Experiment V (IV without sound - thanks Kate)
