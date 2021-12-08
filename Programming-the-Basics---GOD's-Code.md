@@ -1,5 +1,11 @@
 8/12/2001
 
+![](https://static.wikia.nocookie.net/greatc/images/3/3f/CR-FLAME.png/revision/latest/scale-to-width-down/117?cb=20120109130358)
+
+![](https://static.wikia.nocookie.net/greatc/images/2/27/RADAR-001.png/revision/latest/scale-to-width-down/730?cb=20120208122906)
+
+![](https://static.wikia.nocookie.net/greatc/images/d/d3/PXIV.010.png/revision/latest/scale-to-width-down/1000?cb=20120217072026)
+
 Today's Running List
 
 * Losing It, Rush
