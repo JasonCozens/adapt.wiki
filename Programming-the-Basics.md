@@ -8,6 +8,14 @@ God wanted a way of killing agents so he invented the gun. Making sure the kills
 * Fair Kills
 * Broken Hearts
 
+### The Gun
+
+The Gun was straight forward it was simply a small error during an agents manufacture, a bug, a virus, a bacterial or sleeping out of control growth process.
+
+### Fair Kills
+
+Relying on guns for end of life care meant agents with resources could live much longer that poor resources. There seemed to be an injustice whenever the agents are allowed to make the rules. Fair kills were introduced with plagues and famines,
+
 ## Simple Interfaces
 
 If we are going to kill anything we need a way for the hunter to communicated with the hunted. At either end of this communication a cpm[ound interface is needed:
