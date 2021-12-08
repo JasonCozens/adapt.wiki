@@ -23,7 +23,7 @@ I am not annoyed with others closed mindedness just disappointed.
 
 ## Today's Running List
 
-I've found the words of musicians often more useful than scientific papers and theories. Songs seem to ring true in a way labored mathematics does not.
+I've found the words of musicians often more useful than scientific papers and theories. After all we're all looking for the happy haddock, IYKWIM? Songs seem to ring true in a way labored mathematics does not.
 
 * Losing It, Rush
 * Kathy's Song, Simon and Garfunkel
