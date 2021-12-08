@@ -8,6 +8,10 @@ Components need to communicate. They communicate through interface explicit or i
 public class Conuter : ICounter
 ```
 
+### Counting Heartbeats
+
+![Heartbeat](https://www.allaboutcircuits.com/uploads/articles/inverter-with-feedback.jpg)
+
 ## End of Life Counters
 
 Agents are only so good for so long. The age of an agent relates to its counter value. The bigger the counter value the older the agent may be.
