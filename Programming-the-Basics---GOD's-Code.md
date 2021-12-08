@@ -54,17 +54,19 @@ Relying on guns for end of life care meant agents with resources could live much
 ## Counting the Deaths
 
 God would want a way of tracking all the agents that got killed so no agent was around too long.
-If was agent was unaccounted for this could cause a devil of a problem.
+If an agent was unaccounted for this could cause a devil of a problem.
 
 Building a counter at first appeared to be a straight forward problem.
 But then God thought what if one count was missed.
-He realized what he would need to build would be a switch that was reliable and he could guarantee its behavior along discontinuous paths. 
+He realized what he would need to build would be a switch that was so reliable he could guarantee its behavior along discontinuous paths.
+
+I am now going to lay my cards on the table and wager that I will be able to reason so hard that you will be uncertain whether in the Universe you occupy one plus one being equal to two is necessarily try.
 
 ## Simple Interfaces
 
 Let's all work on this together, get your computers at the ready.
 
-If we are going to kill anything we need a way for the hunter to communicated with the hunted. At either end of this communication a compound interface is needed:
+If we are going to kill anything we need a way for the hunter to communicate with the hunted. At either end of this communication a compound interface is needed:
 
 * Simple Interface
 * Data Contract
