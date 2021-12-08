@@ -1,8 +1,18 @@
 8/12/2001
 
+Today's Running List
+
+* Losing It, Rush
+* Kathy's Song, Simon and Garfunkel
+* Listening Wind, Talking Heads
+* At home he feels like a Tourist, Gang of 4
+* Language, Suzanne Vega
+
 God wanted a way of killing agents so he invented the gun. Making sure the kills were fair became very difficult as it relied on counting. God knew that counting was an unreliable process so he gave up counting agents and just killing them in an ergodic journey around his Universe. He soon tired of this and let the agents kill themselves. Any agent would die when its heart stopped.
 
 ## Experiment V (IV without sound - thanks Kate)
+
+> What we want is a device that will kill someone that they value more dearly than any other and will never leave living around or easily discard.
 
 * The Gun
 * Fair Kills
