@@ -43,7 +43,7 @@ God wanted a way of killing agents so he invented the gun. Making sure the kills
 
 ## Experiment V (IV without sound - thanks Kate)
 
-> What we want is a device that will kill someone that they value more dearly than any other and will never leave living around or easily discard.
+> What we want is a device that will kill someone that is loved more dearly than any other and will leave those living around heart broken.
 
 * The Gun
 * Fair Kills
@@ -59,7 +59,7 @@ Relying on guns for end of life care meant agents with resources could live much
 
 ## Broken Hearts
 
-Broken hearts are all the deaths from apoptosis to suicide. Broken Hearts can linger in time with the physical tariling yjr mental/
+Broken hearts are all the deaths from apoptosis to suicide. Broken Hearts can linger in time with the physical body trailing the mental state waiting to be freed but knowing its freedom could cost the freedom of others.
 
 ## Counting the Deaths
 
@@ -68,9 +68,11 @@ If an agent was unaccounted for this could cause a devil of a problem.
 
 Building a counter at first appeared to be a straight forward problem.
 But then God thought what if one count was missed.
-He realized what he would need to build would be a switch that was so reliable he could guarantee its behavior along discontinuous paths.
+He realized that what he would need to build would be a switch that was so reliable he could guarantee its behavior along discontinuous paths.
 
-I am now going to lay my cards on the table and wager that I will be able to reason so hard that you will be uncertain whether in the Universe you occupy one plus one being equal to two is necessarily try.
+Essentially God was going to have to build a 100% reliable over all time switch. Being God he knew this was not possible and retired to his office to draft some plans for some better Alternatively Implemented Universes and hasn't been seen since.
+
+I am now going to lay my cards on the table and wager that I will be able to reason so hard that you will be uncertain whether in the Universe you occupy one plus one being equal to two is necessarily true.
 
 ## Simple Interfaces
 
