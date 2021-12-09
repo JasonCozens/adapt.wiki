@@ -57,6 +57,10 @@ The Gun was straight forward it was simply a small error during an agents manufa
 
 Relying on guns for end of life care meant agents with resources could live much longer that poor resources. There seemed to be an injustice whenever the agents are allowed to make the rules. Fair kills were introduced with plagues and famines,
 
+## Broken Hearts
+
+Broken hearts are all the deaths from apoptosis to suicide. Broken Hearts can linger in time with the physical tariling yjr mental/
+
 ## Counting the Deaths
 
 God would want a way of tracking all the agents that got killed so no agent was around too long.
