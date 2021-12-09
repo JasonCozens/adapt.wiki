@@ -15,9 +15,9 @@ I am not annoyed with others closed mindedness just disappointed.
 
 ## Belief System
 
-> I believe I am a part of what I observer
+> I believe I am a part of what I observer.
 
->
+>  I don’t know what consciousness is. What I know about it I have induced from myself. I believe others are conscious. I have to, otherwise I am alone.
 
 ## Gallery - Some Images from the Work
 
