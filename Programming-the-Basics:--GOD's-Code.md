@@ -90,8 +90,18 @@ If we are going to kill anything we need a way for the hunter to communicate wit
  
 Components need to communicate. They communicate through interfaces explicit or implicit.
 
+We want the counter to unbouded
+
 ``` csharp
-public class Conuter : ICounter
+public class Counter
+    public void Inc();
+    public Aleph0 Value
+```
+
+``` csharp
+public class Counter
+    public void Inc();
+    public Aleph0 Value
 ```
 
 ### Counting Heartbeats
