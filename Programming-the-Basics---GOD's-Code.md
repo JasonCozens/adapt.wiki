@@ -13,6 +13,12 @@ It could have been written in less time had I had more cooperation.
 
 I am not annoyed with others closed mindedness just disappointed.
 
+## Belief System
+
+> I believe I am a part of what I observer
+
+>
+
 ## Gallery - Some Images from the Work
 
 ![](https://static.wikia.nocookie.net/greatc/images/3/3f/CR-FLAME.png/revision/latest/scale-to-width-down/117?cb=20120109130358)
