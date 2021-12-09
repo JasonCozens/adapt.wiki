@@ -19,6 +19,10 @@ I am not annoyed with others closed mindedness just disappointed.
 
 >  I don’t know what consciousness is. What I know about it I have induced from myself. I believe others are conscious. I have to, otherwise I am alone.
 
+## Result of Research
+
+Godel showed that a sufficiently powerful mathematical system is either incomplete or inconsistent but it is undecidable which it is. This was based on a Platonic mathematical Universe, a Euclidean counting system and believing in the law of the excluded middle. Using intuitionistic mathematics it is possible to reason that all mathematical structures are incomplete and inconsistent. This mainly down to time.  
+
 ## Gallery - Some Images from the Work
 
 ![](https://static.wikia.nocookie.net/greatc/images/3/3f/CR-FLAME.png/revision/latest/scale-to-width-down/117?cb=20120109130358)
