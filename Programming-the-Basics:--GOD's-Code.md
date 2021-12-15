@@ -25,6 +25,8 @@ Godel showed that a sufficiently powerful mathematical system is either incomple
 
 # Evidence
 
+If we beleve there uis aphysical Universe, every object be it paticulate  or waveform wull have a lifetime. To transmit information requires an image object to ride on the back of a physical object. The imaginary object is not able to keep its identity beyound the lifetime of it carrier. An equivalent imaginary object can be passed onto another carrier bit its underlying real behaviour will change, This means that no image can persist across a whole Universe unless it is the Universe itself and there is no line between reality and imagination.
+
 ## Gallery - Some Images from the Work
 
 ![](https://static.wikia.nocookie.net/greatc/images/3/3f/CR-FLAME.png/revision/latest/scale-to-width-down/117?cb=20120109130358)
