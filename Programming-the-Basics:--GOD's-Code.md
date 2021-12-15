@@ -23,6 +23,8 @@ I am not annoyed with others closed mindedness just disappointed.
 
 Godel showed that a sufficiently powerful mathematical system is either incomplete or inconsistent but it is undecidable which it is. This was based on a Platonic mathematical Universe, a Euclidean counting system and believing in the law of the excluded middle. Using neo ergodic intuitionistic mathematics it is possible to reason that all mathematical structures are incomplete and inconsistent. This is mainly down to time.  
 
+# Evidence
+
 ## Gallery - Some Images from the Work
 
 ![](https://static.wikia.nocookie.net/greatc/images/3/3f/CR-FLAME.png/revision/latest/scale-to-width-down/117?cb=20120109130358)
