@@ -25,7 +25,7 @@ Godel showed that a sufficiently powerful mathematical system is either incomple
 
 # Evidence
 
-If we beleve there uis aphysical Universe, every object be it paticulate  or waveform wull have a lifetime. To transmit information requires an image object to ride on the back of a physical object. The imaginary object is not able to keep its identity beyound the lifetime of it carrier. An equivalent imaginary object can be passed onto another carrier bit its underlying real behaviour will change, This means that no image can persist across a whole Universe unless it is the Universe itself and there is no line between reality and imagination.
+If we beleve there is a physical Universe, every object be it paticulate  or waveform will have a lifetime. To transmit information requires an image object to ride on the back of a physical object. The image object is not able to keep its identity beyound the lifetime of its carrier. An equivalent image object can be passed onto another carrier but its underlying real behaviour will change. This means that no image can persist across a whole Universe unless it is the Universe itself and there is no line between reality and imagination.
 
 ## Gallery - Some Images from the Work
 
@@ -94,7 +94,7 @@ If we are going to kill anything we need a way for the hunter to communicate wit
  
 Components need to communicate. They communicate through interfaces explicit or implicit.
 
-We want the counter to unbouded
+We want the counter to unbounded
 
 ``` csharp
 public class Counter
