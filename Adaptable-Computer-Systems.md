@@ -22,3 +22,16 @@ Godel showed that a sufficiently powerful mathematical system is either incomple
 # Evidence
 
 If we beleve there is a physical Universe, every object be it paticulate  or waveform will have a lifetime. To transmit information requires an image object to ride on the back of a physical object. The image object is not able to keep its identity beyound the lifetime of its carrier. An equivalent image object can be passed onto another carrier but its underlying real behaviour will change. This means that no image can persist across a whole Universe unless it is the Universe itself and there is no line between reality and imagination.
+
+# Modelling Reality
+
+A digital computer can not model or simulate accurately a real time system.
+
+Digital computers include our own reasoning, i.e. we can not build perfect machines and we can not reaon without fault.
+
+The natural numbers:
+can fake a subset of the algebraic numbers.
+can not model the Special Transcendental numbers
+can not compare two General Transcendental numbers
+There is no such thing as equality in reality
+Equality arises from abstraction which is not real
