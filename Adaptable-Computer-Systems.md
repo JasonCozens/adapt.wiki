@@ -39,8 +39,16 @@ A digital computer can not model or simulate accurately a real time system.
 Digital computers include our own reasoning, i.e. we can not build perfect machines and we can not reaon without fault.
 
 The natural numbers:
-can fake a subset of the algebraic numbers.
-can not model the Special Transcendental numbers
-can not compare two General Transcendental numbers
-There is no such thing as equality in reality
-Equality arises from abstraction which is not real
+* can fake a subset of the algebraic numbers.
+* can not model the Special Transcendental numbers
+* can not compare two General Transcendental numbers
+  * There is no such thing as equality in reality
+  * Equality arises from abstraction which is not real
+
+# Classes of Numbers
+1. Natural
+1. Algebraic
+1. Special Transcendental
+1. General Transcebdental
+
+Classes 1, 2 and 3 are categorical. Class 4 is non-categorical. Establishing the identity of an bject in a general field is not possible.
