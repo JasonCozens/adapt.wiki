@@ -51,4 +51,4 @@ The natural numbers:
 1. Special Transcendental
 1. General Transcebdental
 
-Classes 1, 2 and 3 are categorical. Class 4 is non-categorical. Establishing the identity of an bject in a general field is not possible.
+Classes 1, 2 and 3 are categorical. Class 4 is non-categorical. Establishing the identity of an object in a general field is not possible.
