@@ -9,6 +9,15 @@ _Show that transcendental counters are more reliable but you have problems provi
 
 This paper summarizes my life's main work so far. That's about 41 years plus or take a bit.
 
+**Hypothesis**: To deliver guaranteed general purpose computing systems a new approach to designing and building such systems is required where the structure of both hardware and software is determined by the ability to prove the correctness, reliability, efficiency and affordability of every part of the system.
+
+(C) MMXII E.J.Cozens
+
+> It is not true that the American banking system or the stock and commodity markets or the great manufacturing enterprises would have collapsed had the computer not come along "just in time." It is true that the specific way in which these systems actually developed in the past two decades, and are still developing, would have been impossible without the computer.
+
+Joseph Weizenbaum (**Weizenbaum, 1976**),
+Computer Power and Human Reason - From Judgement to Calculation
+
 ## Belief System
 
 > I believe I am a part of what I observe.
