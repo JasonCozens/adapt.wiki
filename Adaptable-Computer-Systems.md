@@ -7,7 +7,7 @@ _Show that transcendental counters are more reliable but you have problems provi
 
 # Overview
 
-This paper summarizes my life's main work so far. That's about 41 years plus or take a bit.
+This paper summarizes my life's main work so far. That's about 36 years plus or take a bit.
 
 **Hypothesis**: To deliver guaranteed general purpose computing systems a new approach to designing and building such systems is required where the structure of both hardware and software is determined by the ability to prove the correctness, reliability, efficiency and affordability of every part of the system.
 
@@ -30,13 +30,13 @@ Godel showed that a sufficiently powerful mathematical system is either incomple
 
 # Evidence
 
-If we beleve there is a physical Universe, every object be it paticulate  or waveform will have a lifetime. To transmit information requires an image object to ride on the back of a physical object. The image object is not able to keep its identity beyound the lifetime of its carrier. An equivalent image object can be passed onto another carrier but its underlying real behaviour will change. This means that no image can persist across a whole Universe unless it is the Universe itself and there is no line between reality and imagination.
+If we believe there is a physical Universe, every object be it particulate  or waveform will have a lifetime. To transmit information requires an image object to ride on the back of a physical object. The image object is not able to keep its identity beyond the lifetime of its carrier. An equivalent image object can be passed onto another carrier but its underlying real behaviour will change. This means that no image can persist across a whole Universe unless it is the Universe itself and there is no line between reality and imagination.
 
 # Modelling Reality
 
-A digital computer can not model or simulate accurately a real time system.
+A digital computer cannot model or simulate accurately a real time system.
 
-Digital computers include our own reasoning, i.e. we can not build perfect machines and we can not reaon without fault.
+Digital computers include our own reasoning, i.e. we can not build perfect machines and we cannot reason without fault.
 
 The natural numbers:
 * can fake a subset of the algebraic numbers.
@@ -49,6 +49,6 @@ The natural numbers:
 1. Natural
 1. Algebraic
 1. Special Transcendental
-1. General Transcebdental
+1. General Transcendental
 
 Classes 1, 2 and 3 are categorical. Class 4 is non-categorical. Establishing the identity of an object in a general field is not possible.
